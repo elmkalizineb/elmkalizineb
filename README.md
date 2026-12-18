@@ -1,5 +1,5 @@
 # 💫 About Me:
-🎓 Master’s Student in Network & Security<br>💻 Aspiring Full-Stack / Web Developer<br>🌍 Based in Algeria<br>🚀 Passionate about networking, cybersecurity, and web development<br>🎯 Goal: Build real-world projects and start freelancing
+🎓 Master’s Student in Network & Security<br>💻 Aspiring Full-Stack / Web Developer<br>🌍 Based in Algeria<br>🚀 Passionate about networking, cybersecurity, and web development<br>🎯
 
 
 ## 🌐 Socials:
